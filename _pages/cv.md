@@ -10,12 +10,13 @@ redirect_from:
 {% include base_path %}
 
 ## Education
-* **PhD, Psychology - Cognitive and Behavioral Neuroscience**, George Mason University (2025 - Present)
+* **PhD, Psychology - Cognitive and Behavioral Neuroscience**, George Mason University (2026 - Present)
   * Advisor: James C Thompson, PhD
 * **BS, Neuroscience**, George Mason University (2013 - 2016)
+* Northern Virginia Community College (2010 - 2013)
 
 ## Publications
-1. Xu T., Kiar G., Cho, J.W., Bridgeford E., Nikolaidis, A., Vogelstein, J.T., Milham, M. (2023). ReX: an interactive tool for quantifying and optimizing measurement reliability for the study of individual differences. *Nature Methods*.
+1. Xu T., Kiar G., Cho, J.W., Bridgeford E., Nikolaidis, A., Vogelstein, J.T., Milham, M. (2023). ReX: an integrative tool for quantifying and optimizing measurement reliability for the study of individual differences. *Nature Methods*.
 2. Wang X., Li, X., Cho, J.W., Russ, B., Rajamani N., Omelchenko, A., Ai L., Korchmaros A., Sawiak S., Benn R., Garcia-Saldivar P., Wang Z., Kalin N., Schoeder C., Craddock R., Fox A., Evans A., Messinger A., Milham M., Xu T. (2021). U-net model for brain extraction: Trained on humans for transfer to non-human primates. *Neuroimage*.
 3. Cho, J.W., Korchmaros, A., Vogelstein, J.T., Milham, M., Xu, T. (2020). Impact of Concatenating fMRI Data on Reliability for Functional Connectomics. *Neuroimage*.
 4. Schwartz B, Teslovich T, You X, Cho J, Schooler N, Kokkinos P, Vaidya C. (2018). An Exploratory Study of Exercise-related Effects on Memory and Hippocampal Connectivity in Schizophrenia. *Clin Schizophr Relat Psychoses*.
@@ -35,7 +36,7 @@ redirect_from:
 12. Cho, J.W., Smith, L., Flinn, J., Burdett, D., Ackermann, R.F., Bachus, S.E. Parallels between individual variability in hippocampal NR2a expression and Morris Water Maze learning. Society for Neuroscience 2013.
 
 ## Professional Experience
-* **Data Science Consultant** - Accenture, New York, NY (January 2022 - Present)
+* **Data Science Manager** - Accenture, New York, NY (January 2022 - Present)
   * Led client/stakeholder workshops, meetings and presentations to improve engagement with analytical tools, define business problems, and effectively communicate data-driven solutions and ML model results to non-technical audiences.
   * Designed and developed an ensemble model consisting of time series forecasting with Prophet and XGBoost classification to predict spikes in generator repairs for financial planning.
   * Designed and productionized XGBoost models to improve pipeline efficiency and reduce operational costs (~$17M) by forecasting wireless network site build time-to-completion with ~80% prediction accuracy. Insights delivered to finance and engineering analytics directors and VP’s.
@@ -63,10 +64,13 @@ redirect_from:
   * Acquired experience with preparing and cryosectioning mouse brains, in-situ hybridization and statistical analysis of Morris Water Maze data.
 
 ## Teaching Experience
+* **Graduate Teaching Assistant** - George Mason University, Fairfax, VA (Fall 2026)
+  * Research Methods and Biopsychology Lab.
+
 * **Data Science Mentor** - Accenture, New York, NY (January 2024 - Present)
   * Mentored 2 interns and 1 analyst to successfully design and implement end-to-end ML pipelines consisting of ETL, feature engineering, model testing and pipeline deployment.
 
-* **Instructor/Tutor** - Virginia Korean Baptist Church Academy, Fairfax VA (May 2014 - May 2025)
+* **Instructor/Tutor** - Virginia Korean Baptist Church Academy, Fairfax VA (May 2014 - May 2015)
   * Created lesson plans based on students’ syllabi to review prior material and prepare for upcoming classes (Algebra, Pre-Calc, AP Calculus AB).
   * Supervised class projects, writing, and test preparation.
 

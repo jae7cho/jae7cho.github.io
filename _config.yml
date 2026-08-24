@@ -12,21 +12,21 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Jae Wook Cho / 🧠⛷️⛰️🏌"
 title_separator          : "-"
 name                     : &name "Jae Wook Cho"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "PhD student in Cognitive and Behavioral Neuroscience at George Mason University, working on neuroimaging, functional connectivity, and machine learning."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://jae7cho.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "jae7cho/jae7cho.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "20251114_125544.jpg"
+  avatar           : "jae_ski_avatar.jpg"
   name             : "Jae"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Cognitive and Behavioral Neuroscience PhD student. fMRI, functional connectivity, and machine learning."
   location         : "Fairfax, VA"
   employer         : "George Mason University"
   uri              : # URL
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "jae7cho"
+  github           : # Username
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
