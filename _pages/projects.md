@@ -11,6 +11,8 @@ author_profile: true
 .figrow { display: flex; gap: 1.5em; align-items: flex-start; }
 .figrow .figimg { flex: 0 0 31.5%; max-width: 31.5%; }
 .figrow .figimg img { width: 100%; height: auto; display: block; }
+.figrow .figimg-wide { flex: 0 0 42%; max-width: 42%; }
+.figrow .figimg-wide img { width: 100%; height: auto; display: block; }
 .figrow .figimg-tall { flex: 0 0 auto; }
 .figrow .figimg-tall img { height: 420px; width: auto; max-width: 100%; display: block; }
 .figrow .figlogo { flex: 0 0 24%; max-width: 24%; }
@@ -22,6 +24,7 @@ author_profile: true
   .figrow { display: block; }
   .figrow .figimg { max-width: 100%; margin-bottom: 1em; }
   .figrow .figlogo { max-width: 60%; margin-top: 1em; }
+  .figrow .figimg-wide { max-width: 100%; margin-top: 1em; }
   .figrow .figimg-tall { margin-top: 1em; }
   .figrow .figimg-tall img { height: auto; width: 100%; }
 }
@@ -62,9 +65,9 @@ Reward probability signals in ventral prefrontal cortex have been characterized 
   <div class="figtext">
     <p>Communication between cortical areas can be described by a low-dimensional subspace, and there is evidence that this subspace is not fixed within a single behavioral event. Whether such structure could be recovered from a hemodynamic measurement is a separate question from whether it exists, and depends on what the measurement preserves rather than on temporal resolution alone. The present work forward-models experimental spiking data, recorded from macaque motor cortex during a reaching task, through a hemodynamic response function and samples the result as an fMRI acquisition would, then asks which features of the underlying population geometry survive. The limit comes from the length of the analysis window relative to the hemodynamic response rather than from how fast the data are sampled, so faster acquisition does not address it. This yields a concrete design target: how far apart in time two epochs must be placed before the difference between them can be recovered.</p>
   </div>
-  <div class="figimg-tall">
-    <a href="/images/M1.png">
-      <img src="/images/M1.png" alt="Communication subspace dimensionality, a within-reach rotation schematic, and per-session reconfiguration excess for two monkeys">
+  <div class="figimg-wide">
+    <a href="/images/M1Toy.png">
+      <img src="/images/M1Toy.png" alt="Toy model: trial spiking binned into early and late halves, with subspace geometry recovered directly and through the hemodynamic transform, and the principal angle between halves in each case">
     </a>
   </div>
 </div>
