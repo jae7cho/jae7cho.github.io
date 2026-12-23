@@ -1,6 +1,9 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Jae Wook Cho - Cognitive Neuroscience PhD Student"
+description: "Jae Wook Cho is a PhD student at George Mason University studying the reliability, prediction, and biological validity of fMRI measures."
+preview_image: "preview_home.jpg"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
